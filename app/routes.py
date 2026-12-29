@@ -292,7 +292,7 @@ PORTFOLIO_DATA = {
                 "Applied CSRF protection, secure session management, validation, and ownership-based authorization to strengthen application security.",
             ],
             "image": "/static/assets/images/projects/shazblog.png",
-            "live_url": "https://shazblog.shaziazameer.dev/",
+            "live_url": "https://blog.shaziazameer.dev/",
             "github_url": "https://github.com/Shazia-Zameer-999/flask-blog",
             "featured": True,
         },
